@@ -1,0 +1,235 @@
+# AdGuardHome.yaml -> a meglévő `filters:` lista alá fűzd (AGH leállítva!)
+# RethinkDNS-ből átvett blocklistek, generálva: 2026-11-03
+filters:
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/hoshsadiq/adblock-nocoin-list/master/hosts.txt'
+    name: 'RDNS · NoCoin: hoshsadiq'
+    id: 1762000000001
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/ShadowWhisperer/BlockLists/master/Lists/Cryptocurrency'
+    name: 'RDNS · NoCoin: ShadowWhisperer Cryptocurrency'
+    id: 1762000000002
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/olbat/ut1-blacklists/master/blacklists/cryptojacking/domains'
+    name: 'RDNS · NoCoin: Olbat cryptojacking'
+    id: 1762000000003
+  - enabled: true
+    url: 'https://v.firebog.net/hosts/Prigent-Crypto.txt'
+    name: 'RDNS · NoCoin: Prigent-Crypto (Firebog)'
+    id: 1762000000004
+  - enabled: true
+    url: 'https://malware-filter.gitlab.io/malware-filter/urlhaus-filter-agh.txt'
+    name: 'RDNS · Malware: URLhaus (abuse.ch, AGH format)'
+    id: 1762000000005
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/StevenBlack/hosts/master/data/add.Risk/hosts'
+    name: 'RDNS · Security: StevenBlack add.Risk'
+    id: 1762000000006
+  - enabled: true
+    url: 'https://gitlab.com/quidsup/notrack-annoyance-blocklist/-/raw/master/annoyance.list'
+    name: 'RDNS · NoTrack Annoyance (Quidsup)'
+    id: 1762000000007
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/Spam404/lists/master/main-blacklist.txt'
+    name: 'RDNS · Spam404: main'
+    id: 1762000000008
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.Spam/hosts'
+    name: 'RDNS · Spam404: FadeMind add.Spam'
+    id: 1762000000009
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/olbat/ut1-blacklists/master/blacklists/malware/domains'
+    name: 'RDNS · Malware (Olbat UT1)'
+    id: 1762000000010
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/olbat/ut1-blacklists/master/blacklists/phishing/domains'
+    name: 'RDNS · Phishing (Olbat UT1)'
+    id: 1762000000011
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/stamparm/blackbook/master/blackbook.txt'
+    name: 'RDNS · Blackbook (Miroslav Stampar)'
+    id: 1762000000012
+  - enabled: true
+    url: 'https://dl.red.flag.domains/red.flag.domains.txt'
+    name: 'RDNS · Red Flag Domains'
+    id: 1762000000013
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-07-18_nso/domains.txt'
+    name: 'RDNS · Amnesty: NSO'
+    id: 1762000000014
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-10-07_donot/domains.txt'
+    name: 'RDNS · Amnesty: DoNot'
+    id: 1762000000015
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/AmnestyTech/investigations/master/2021-12-16_cytrox/domains.txt'
+    name: 'RDNS · Amnesty: Cytrox'
+    id: 1762000000016
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/cbuijs/accomplist/master/autodiscover/plain.black.domain.level-1.list'
+    name: 'RDNS · Amnesty+: cbuijs autodiscover'
+    id: 1762000000017
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/fmhy/FMHYFilterlist/main/filterlist-domains.txt'
+    name: 'RDNS · Amnesty+: FMHY filterlist'
+    id: 1762000000018
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/sophoslabs/covid-iocs/master/malicious_domains.txt'
+    name: 'RDNS · Malicious domains (Sophos Labs)'
+    id: 1762000000019
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/badmojr/1Hosts/master/Lite/adblock.txt'
+    name: 'RDNS · 1Hosts (Lite)'
+    id: 1762000000020
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/ABPindo/indonesianadblockrules/master/subscriptions/domain.txt'
+    name: 'RDNS · ABPindo'
+    id: 1762000000021
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/FadeMind/hosts.extras/master/add.2o7Net/hosts'
+    name: 'RDNS · Add.2o7Net (FadeMind)'
+    id: 1762000000022
+  - enabled: true
+    url: 'https://adguardteam.github.io/HostlistsRegistry/assets/filter_1.txt'
+    name: 'RDNS · AdGuard DNS filter'
+    id: 1762000000023
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/AdroitAdorKhan/antipopads-re/master/formats/domains.txt'
+    name: 'RDNS · Anti Pop Ads 2 (Ador Khan)'
+    id: 1762000000024
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/anudeepND/blacklist/master/adservers.txt'
+    name: 'RDNS · Anudeep''s Blacklist'
+    id: 1762000000025
+  - enabled: true
+    url: 'https://small.oisd.nl/'
+    name: 'RDNS · OISD (small)'
+    id: 1762000000026
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/MajkiIT/polish-ads-filter/master/polish-pihole-filters/hostfile.txt'
+    name: 'RDNS · Polish filters (Certyficate.IT)'
+    id: 1762000000027
+  - enabled: true
+    url: 'https://s3.amazonaws.com/lists.disconnect.me/simple_ad.txt'
+    name: 'RDNS · Disconnect: Ads'
+    id: 1762000000028
+  - enabled: true
+    url: 'https://s3.amazonaws.com/lists.disconnect.me/simple_malvertising.txt'
+    name: 'RDNS · Disconnect: Malvertising'
+    id: 1762000000029
+  - enabled: true
+    url: 'https://s3.amazonaws.com/lists.disconnect.me/simple_tracking.txt'
+    name: 'RDNS · Disconnect: Tracking'
+    id: 1762000000030
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/cbuijs/accomplist/master/easylist/optimized.black.domain.list'
+    name: 'RDNS · EasyList Basic (cbuijs domains)'
+    id: 1762000000031
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/multi.txt'
+    name: 'RDNS · HaGeZi Multi Normal'
+    id: 1762000000032
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/light.txt'
+    name: 'RDNS · HaGeZi Multi Light'
+    id: 1762000000033
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/lassekongo83/Frellwits-filter-lists/master/Frellwits-Swedish-Hosts-File.txt'
+    name: 'RDNS · Frellwit''s Swedish Hosts File'
+    id: 1762000000034
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/bigdargon/hostsVN/master/option/domain.txt'
+    name: 'RDNS · HostsVN'
+    id: 1762000000035
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/hufilter/hufilter/gh-pages/hufilter-dns.txt'
+    name: 'RDNS · Hufilter (DNS)'
+    id: 1762000000036
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/Latvian-List/adblock-latvian/master/lists/latvian-list.txt'
+    name: 'RDNS · Latvian List'
+    id: 1762000000037
+  - enabled: true
+    url: 'https://easylist-downloads.adblockplus.org/Liste_AR.txt'
+    name: 'RDNS · EasyList: Liste AR'
+    id: 1762000000038
+  - enabled: true
+    url: 'https://easylist-downloads.adblockplus.org/liste_fr.txt'
+    name: 'RDNS · EasyList: Liste FR'
+    id: 1762000000039
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/VeleSila/yhosts/master/hosts'
+    name: 'RDNS · VeleSila (yhosts)'
+    id: 1762000000040
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/tiuxo/hosts/master/ads'
+    name: 'RDNS · Tiuxo (ads)'
+    id: 1762000000041
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/Perflyst/PiHoleBlocklist/master/SmartTV-AGH.txt'
+    name: 'RDNS · Smart TV Blocklist (Perflyst, AGH)'
+    id: 1762000000042
+  - enabled: true
+    url: 'https://pgl.yoyo.org/adservers/serverlist.php?hostformat=adblockplus&showintro=1&mimetype=plaintext'
+    name: 'RDNS · Peter Lowe'
+    id: 1762000000043
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/bongochong/CombinedPrivacyBlockLists/master/MiniLists/NoFormatting/mini-cpbl-wildcard-blacklist.txt'
+    name: 'RDNS · CPBL Light (bongochong)'
+    id: 1762000000044
+  - enabled: true
+    url: 'https://someonewhocares.org/hosts/zero/hosts'
+    name: 'RDNS · someonewhocares.org (Dan Pollock)'
+    id: 1762000000045
+  - enabled: true
+    url: 'https://v.firebog.net/hosts/static/w3kbl.txt'
+    name: 'RDNS · Personal Blocklist (WaLLy3K)'
+    id: 1762000000046
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/spy.txt'
+    name: 'RDNS · Windows Telemetry: WSB spy'
+    id: 1762000000047
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/crazy-max/WindowsSpyBlocker/master/data/hosts/extra.txt'
+    name: 'RDNS · Windows Telemetry: WSB extra'
+    id: 1762000000048
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/RPiList/specials/master/Blocklisten/Win10Telemetry'
+    name: 'RDNS · Windows Telemetry: RPiList Win10'
+    id: 1762000000049
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/yous/YousList/master/hosts.txt'
+    name: 'RDNS · YousList'
+    id: 1762000000050
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.huawei.txt'
+    name: 'RDNS · Native tracking: Huawei (HaGeZi)'
+    id: 1762000000051
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.samsung.txt'
+    name: 'RDNS · Native tracking: Samsung (HaGeZi)'
+    id: 1762000000052
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/hagezi/dns-blocklists/main/adblock/native.xiaomi.txt'
+    name: 'RDNS · Native tracking: Xiaomi (HaGeZi)'
+    id: 1762000000053
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/unknownFalleN/xiaomi-dns-blocklist/master/xiaomi_dns_block.lst'
+    name: 'RDNS · Native tracking: Xiaomi (unknownFalleN)'
+    id: 1762000000054
+  - enabled: true
+    url: 'https://big.oisd.nl/'
+    name: 'RDNS · OISD (big)'
+    id: 1762000000055
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/jerryn70/GoodbyeAds/master/Extension/GoodbyeAds-Spotify-AdBlock.txt'
+    name: 'RDNS · Spotify Ads (GoodbyeAds)'
+    id: 1762000000056
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/tim-hub/tiny-cn-blocklist-replenish/master/common.txt'
+    name: 'RDNS · Tiny China Block List Replenish: common'
+    id: 1762000000057
+  - enabled: true
+    url: 'https://raw.githubusercontent.com/tim-hub/tiny-cn-blocklist-replenish/master/others.txt'
+    name: 'RDNS · Tiny China Block List Replenish: others'
+    id: 1762000000058
